@@ -44,7 +44,7 @@ export function CareCatalog() {
             src={item.image}
             alt={`Imagem relacionada a ${item.title}`}
             fill
-            quality={75}
+            quality={85}
             sizes="(max-width: 800px) 90vw, 52vw"
           />
         </div>
@@ -93,7 +93,7 @@ export function SignalCatalog() {
             src={item.image}
             alt={`Detalhe automotivo relacionado a ${item.title}`}
             fill
-            quality={75}
+            quality={85}
             sizes="(max-width: 800px) 90vw, 40vw"
           />
         </div>
