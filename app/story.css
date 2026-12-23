@@ -1,0 +1,128 @@
+[data-variant="whatsapp-lab-story"] :is(.whatsapp-lab-scroll-journey, .photo-story) { display: none; }
+[data-variant="whatsapp-lab-story-hero"] :is(.whatsapp-lab-scroll-journey, .photo-story, .zoom-track, .story-hero-zoom) { display: none; }
+[data-variant^="whatsapp-lab-story"] main > section:not(.whatsapp-lab-scroll-journey) {
+  opacity: 1 !important;
+  transform: none !important;
+  clip-path: none !important;
+}
+[data-variant^="whatsapp-lab-story"] :is(.service-card, .step-row, .accordion-item, .symptom-option, .dashboard-console, .dashboard-guidance, .photo-story figure) {
+  opacity: 1 !important;
+  transform: none !important;
+}
+[data-variant="whatsapp-lab-story"] main > section::before,
+[data-variant="whatsapp-lab-story"] main > section::after { content: none !important; }
+
+.story-intro { position: relative; isolation: isolate; overflow: hidden; padding: clamp(64px, 9vw, 160px) 0; background: #0d211c; color: #f3f6ec; }
+.story-intro h1 { max-width: 12ch; margin: .18em 0; font: 500 clamp(3rem, 8vw, 8rem)/.96 Georgia, serif; letter-spacing: -.055em; }
+.story-intro em { color: #d4f05b; }
+.story-intro p:not(.eyebrow) { max-width: 42ch; margin: 1.6em 0; }
+.story-intro a { display: inline-block; margin: 12px 16px; }
+.story-paths { position: absolute; inset: 0; z-index: -1; width: 100%; height: 100%; color: #87cda8; pointer-events: none; }
+.story-paths path { fill: none; stroke: currentColor; stroke-width: 1.45; stroke-dasharray: .64 .12 .16 .08; opacity: .48; animation: story-trace 12s linear infinite; }
+.services-section .story-paths { color: #296c56; }
+@keyframes story-trace { to { stroke-dashoffset: -1; } }
+@keyframes story-hero-zoom-in {
+  from { transform: scale(.96); opacity: .86; }
+  to { transform: scale(4.2); opacity: 1; }
+}
+
+.story-hero-zoom { display: none; }
+.story-hero-zoom-sticky { position: sticky; top: 0; height: 100svh; min-height: 620px; overflow: hidden; isolation: isolate; }
+.story-hero-zoom-images { position: absolute; inset: 0; z-index: -1; overflow: hidden; background: #0d211c; }
+.story-hero-zoom-images::after { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(7,20,15,.82), rgba(7,20,15,.23) 72%), linear-gradient(0deg, rgba(7,20,15,.7), transparent 58%); content: ""; }
+.story-hero-layer { position: absolute; inset: 0; will-change: transform; animation: story-hero-zoom-in linear both; animation-timeline: view(block); animation-range: entry 0% exit 100%; }
+.story-hero-layer img { object-fit: cover; }
+.story-hero-layer:nth-child(1) img { clip-path: inset(34% 30% 28% 34%); }
+.story-hero-layer:nth-child(2) img { clip-path: inset(8% 46% 52% 12%); }
+.story-hero-layer:nth-child(3) img { clip-path: inset(44% 10% 18% 53%); }
+.story-hero-layer:nth-child(4) img { clip-path: inset(60% 28% 8% 8%); }
+.story-hero-layer:nth-child(2) { animation-delay: -1.2s; }
+.story-hero-layer:nth-child(3) { animation-delay: -2s; }
+.story-hero-layer:nth-child(4) { animation-delay: -2.8s; }
+.story-hero-copy { position: relative; display: flex; flex-direction: column; justify-content: center; height: 100%; }
+.story-hero-copy h1 { max-width: 9ch; margin: .2em 0; color: #f3f6ec; font: 500 clamp(3.4rem, 8vw, 8rem)/.94 Georgia, serif; letter-spacing: -.06em; }
+.story-hero-copy h1 em { color: #d4f05b; }
+.story-hero-copy > p:not(.eyebrow) { max-width: 34ch; margin: 1.4em 0; color: #bfd2c6; font-size: clamp(1rem, 1.6vw, 1.25rem); }
+.story-hero-copy small { margin-top: 22px; color: #a1c5ae; letter-spacing: .12em; text-transform: uppercase; }
+[data-variant="whatsapp-lab-story-hero"] .services-section,
+[data-variant="whatsapp-lab-story-hero"] .symptom-section,
+[data-variant="whatsapp-lab-story-hero"] .steps-section,
+[data-variant="whatsapp-lab-story-hero"] .objections-section { background: #edf2ec; }
+
+.zoom-track { height: 245svh; background: #101917; position: relative; scroll-margin-top: 0; }
+.zoom-window { position: sticky; top: 0; height: 100svh; overflow: hidden; }
+.zoom-layer { position: absolute; inset: 0; display: grid; place-items: center; pointer-events: none; }
+.zoom-layer > div { position: relative; width: 26%; height: 26%; overflow: hidden; }
+.zoom-layer img { object-fit: cover; }
+.zoom-layer:nth-child(2) > div { width: 36%; height: 27%; left: 6%; top: -29%; }
+.zoom-layer:nth-child(3) > div { width: 20%; height: 44%; left: -26%; top: -9%; }
+.zoom-layer:nth-child(4) > div { width: 27%; height: 32%; left: 29%; top: 1%; }
+.zoom-layer:nth-child(5) > div { width: 42%; height: 23%; left: -6%; top: 28%; }
+.zoom-caption { position: absolute; inset: auto 0 0; padding: 12vh 5vw 5vh; color: white; background: linear-gradient(transparent, #07150fe6); }
+.zoom-caption h2 { margin: 4px 0; font: 400 clamp(2rem, 5vw, 5rem)/1 Georgia, serif; }
+.zoom-caption small { letter-spacing: .15em; }
+[data-variant="whatsapp-lab-story"] .symptom-section { background: #172b24; }
+[data-variant="whatsapp-lab-story"] .steps-list { position: relative; border-inline-start: 2px solid var(--line); padding-inline-start: 1rem; }
+[data-variant="whatsapp-lab-story"] .steps-list::before { content: ""; position: absolute; inset: 0 auto 0 -2px; width: 2px; background: var(--green); transform-origin: top; }
+[data-variant^="whatsapp-lab-story"] .steps-heading .button { margin-top: 1.4rem; }
+
+.story-reveal-section { height: 330vh; background: #edf2ec; color: #13201d; }
+.story-reveal-sticky { position: sticky; top: 78px; display: grid; grid-template-columns: minmax(220px, .7fr) minmax(280px, 1fr) minmax(320px, 1.15fr); align-items: center; gap: clamp(22px, 4vw, 64px); height: calc(100vh - 78px); min-height: 620px; padding: 6vw; overflow: hidden; }
+.story-reveal-head h2 { margin: .25em 0; font: 500 clamp(2.4rem, 5vw, 5.4rem)/.94 Georgia, serif; letter-spacing: -.05em; }
+.story-reveal-head > p:not(.eyebrow) { max-width: 28ch; color: #63736b; }
+.story-reveal-visual { position: relative; height: min(58vh, 520px); min-height: 320px; overflow: hidden; background: #10241d; box-shadow: 18px 24px 60px rgba(15, 38, 28, .15); }
+.story-reveal-image { position: absolute; inset: 0; }
+.story-reveal-image img { object-fit: cover; }
+.story-reveal-image-shade { position: absolute; inset: 0; background: linear-gradient(0deg, rgba(7, 20, 15, .72), transparent 58%); pointer-events: none; }
+.story-reveal-visual > span { position: absolute; right: 18px; bottom: 18px; color: #d4f05b; font-size: .62rem; font-weight: 800; letter-spacing: .12em; }
+.story-reveal-items { height: 100%; overflow: hidden; }
+.story-reveal-items article { position: relative; display: grid; grid-template-columns: 38px 1fr; gap: 14px; align-items: start; min-height: 24%; padding: 28px 0; border-top: 1px solid #b7c9bb; color: #809087; transition: color .4s, transform .4s; }
+.story-reveal-items article > span { color: #dd7947; font-size: .7rem; font-weight: 900; }
+.story-reveal-items article h3 { margin: 0 0 8px; font: 500 clamp(1.2rem, 2vw, 1.8rem)/1.1 Georgia, serif; }
+.story-reveal-items article p { max-width: 35ch; margin: 0; font-size: .9rem; }
+.story-reveal-items article.is-active { color: #13201d; transform: translateX(10px); }
+.story-reveal-items article i { position: absolute; top: -1px; left: 0; width: 0; height: 2px; background: #16a05d; transition: width .4s; }
+.story-reveal-items article.is-active i { width: 100%; }
+[data-variant^="whatsapp-lab-story"] .story-reveal-section { display: block; }
+@media (max-width: 800px) {
+  .story-reveal-section { height: 350vh; }
+  .story-reveal-sticky { top: 58px; grid-template-columns: 1fr; grid-template-rows: auto 27vh 1fr; gap: 16px; height: calc(100vh - 58px); min-height: 650px; padding: 28px 20px; }
+  .story-reveal-head h2 { font-size: clamp(2.3rem, 10vw, 4rem); }
+  .story-reveal-head > p:not(.eyebrow) { margin: 8px 0; }
+  .story-reveal-visual { min-height: 165px; height: 27vh; }
+  .story-reveal-items article { min-height: 24%; padding: 14px 0; }
+  .story-reveal-items article p { font-size: .78rem; }
+}
+.step-photo { position: relative; grid-column: 1 / -1; height: clamp(130px, 18vw, 220px); }
+.step-photo img { object-fit: cover; }
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    [data-variant="whatsapp-lab-story"][data-motion="bold"] .steps-list::before { animation: story-progress linear both; animation-timeline: view(); animation-range: cover 10% cover 90%; }
+    @keyframes story-progress { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+  }
+  [data-variant="whatsapp-lab-story"][data-motion="bold"] .step-photo { animation: story-wipe linear both; animation-timeline: view(); animation-range: entry 0% cover 34%; }
+  @keyframes story-wipe { from { clip-path: inset(0 0 82%); } to { clip-path: inset(0); } }
+  [data-variant="whatsapp-lab-story"][data-motion="bold"] .step-row { animation: story-step linear both; animation-timeline: view(); animation-range: entry 0% cover 40%; }
+  @keyframes story-step { from { opacity: .45; translate: 0 24px; } to { opacity: 1; translate: 0; } }
+}
+[data-variant="whatsapp-lab-story"][data-motion="calm"] .zoom-track { height: 80svh; }
+[data-variant="whatsapp-lab-story"][data-motion="calm"] .zoom-window { position: relative; height: 100%; }
+[data-variant="whatsapp-lab-story"][data-motion="calm"] .zoom-layer { transform: none !important; }
+[data-motion="calm"] .story-paths path { animation: none; }
+@media (prefers-reduced-motion: reduce) {
+  .zoom-track { height: 80svh; }
+  .zoom-window { position: relative; height: 100%; }
+  .zoom-layer { transform: none !important; }
+  .story-paths path { animation: none; }
+  .story-hero-zoom { height: 100svh; }
+  .story-hero-zoom-sticky { position: relative; }
+  .story-hero-layer { animation: none; transform: none; }
+}
+@media (max-width: 680px) {
+  .story-hero-zoom { height: 205svh; }
+  .story-hero-copy { justify-content: flex-end; padding-bottom: 12vh; }
+  .story-hero-copy h1 { font-size: clamp(3rem, 15vw, 5.5rem); }
+}
+@supports not (animation-timeline: view()) {
+  .story-hero-layer { animation: none; transform: scale(1.02); }
+}
