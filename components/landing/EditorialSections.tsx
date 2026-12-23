@@ -15,7 +15,7 @@ export function Editorial() {
             src="/images/mecanico-motor.jpg"
             alt="Inspeção de um motor em oficina"
             fill
-            quality={85}
+            quality={75}
             sizes="(max-width: 800px) 85vw, 42vw"
           />
         </div>
@@ -24,7 +24,7 @@ export function Editorial() {
             src="/images/automotive/diagnostic.jpg"
             alt="Mecânico usando equipamento de diagnóstico automotivo"
             fill
-            quality={85}
+            quality={75}
             sizes="(max-width: 800px) 53vw, 22vw"
           />
         </div>
@@ -71,7 +71,7 @@ export function Asymmetric() {
           src="/images/pexels/workshop.jpg"
           alt="Veículos sendo atendidos dentro de uma oficina"
           fill
-          quality={85}
+          quality={75}
           sizes="(max-width: 800px) 100vw, 42vw"
         />
       </div>
@@ -80,7 +80,7 @@ export function Asymmetric() {
           src="/images/pexels/undercarriage.jpg"
           alt="Inspeção de componentes na parte inferior de um veículo"
           fill
-          quality={85}
+          quality={75}
           sizes="(max-width: 800px) 100vw, 20vw"
         />
       </div>

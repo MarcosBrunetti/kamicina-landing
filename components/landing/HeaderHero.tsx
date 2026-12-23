@@ -58,7 +58,7 @@ export function Hero() {
         alt="Mecânico inspecionando um carro em uma oficina"
         fill
         priority
-        quality={85}
+        quality={75}
         sizes="100vw"
         className="hero-image"
       />
